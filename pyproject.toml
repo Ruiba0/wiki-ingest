@@ -1,0 +1,18 @@
+[project]
+name = "wiki-ingest"
+version = "0.1.0"
+description = "Thread → LLM Wiki ingest tool: route dev-session knowledge into multiple Obsidian LLM-wiki vaults"
+license = "MIT"
+authors = [{name = "Ruiba0"}]
+repository = "https://github.com/Ruiba0/wiki-ingest"
+requires-python = ">=3.9"
+
+[project.scripts]
+wiki-ingest = "wiki_ingest.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["wiki_ingest"]
